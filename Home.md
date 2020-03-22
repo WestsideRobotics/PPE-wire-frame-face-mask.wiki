@@ -1,15 +1,15 @@
 
-This page describes how to make a simple copper wire frame that can hold microfiber fabric or filter material snugly and comfortably against the face.
+This page describes how to make a simple copper wire frame that may hold microfiber fabric or filter material snugly and comfortably against the face.
 
 Please send questions or comments to westsiderobotics@verizon.net
 
-## Materials to make 100 frames
+## Materials to make 100 masks
 
 Copper wire, AWG 14, solid (not stranded), insulated, 100 ft.  Example source: [Lowe's for $19.57](https://www.lowes.com/pd/Southwire-100-ft-14-AWG-Solid-White-Copper-THHN-Wire-By-the-Roll/1000777308)
 
 Heat Shrink Butt Connectors Blue 16-14 AWG, Qty 100.  Example source: [Amazon for $13.99](https://www.amazon.com/gp/product/B07Q7N955L), or $8 on eBay.
 
-Microfiber cloth, computer/phone wipes, Qty 100, 5-1/4" to 7 inches square.  Example source: [Amazon for $16.99](https://www.amazon.com/gp/product/B083GSDLHM), or $7 on eBay, 13 cm square. 
+Microfiber cloth, computer/phone wipes, Qty 100, precut square, 5-1/4 to 7 inches.  Example source: [Amazon for $16.99](https://www.amazon.com/gp/product/B083GSDLHM), or $7 on eBay, 13 cm square. 
 
 Hair ties, ponytail holders, Qty 400.  Example source: 99 Cents Only Store, pack of 50 for $0.99.
 
@@ -33,11 +33,53 @@ Insert one end of the bare wire tip fully into the butt connector.  Use the crim
 
 Repeat that step for the other end of the wire.  This will form a loop.
 
-## Step 3: form the loop to your face
+## Step 3: shrink the connector tubing
 
-This is optional, if you are not the intended user of this mask.  Some users may prefer the loop to be roughly formed to a shape, then customizing it to their own face.  Other users may prefer to start with a round loop and do the entire forming process on their own face.
+Secure the wire loop to allow safe application of heat.
+
+Turn on the heat gun (low setting), allow 30-60 seconds to reach a steady temperature.  Apply hot air to the connector ends, evenly all around.  Avoid aiming the heat at hands, clothing, furniture, etc.  Stop as soon as the connector shrink-tubing has sealed around the wire insulation, evenly all around.
+
+Allow the wire loop to cool down.  Turn off the heat gun, taking great care to avoid touching the hot nozzle to any object or material.
+
+## Step 4: form the loop to your face
 
 Place the butt connector at the bottom, between the lower lip and the chin.  Raise the upper part of the loop onto the bridge of the nose.  Pinch the wire to shape it around your nose first.  Work downwards from the top, on both sides, forming the wire against the sides of the nose.  Form a sharper corner downward at the upper cheekbone; this will be an attach point for the ear loops.  From there the wire runs downward across the cheeks, to a sharp corner forwards around the front of the chin (under the lower lip).
 
 Continue this forming work until the loop sits snugly against the face, all around, when pulled gently backward from the left and right sides at the cheekbone 'corner'.  For smaller faces, any extra wire should be pulled outwards towards the ears, making the frame wider and shorter.
+
+## Step 5: attach the ear loops
+
+Two standard hair ties can reach from the edge of the frame to the ear.  The second hair tie hooks around the ear.
+
+Loop one hair tie as shown, tightly around the wire loop, at the upper cheekbone corner.
+
+Then link the other hair tie to the first one, with a tight connection.
+
+Repeat on the other side.
+
+It's optional to add another hair tie at the lower cheek corner.  This gives a high pull around the nose, and a low pull against the chin.
+
+## Step 6: apply microfiber
+
+Place the microfiber (fabric) square against the wire frame, with one corner at the high point.  Make sure all of the frame is covered by the fabric.
+
+Still holding this horizontally, place your face down into the fabric.  Attach the ear loops around the ears.
+
+Raise your head, look in a mirror and adjust the fabric as needed.  It should drape over the wire frame equally all around, except extra material can hang down below the chin.  Eyesight must not be obstructed.  Verify that protective eyewear can rest above or on top of the frame and fabric.
+
+If the fabric is uncomfortably tight against the lips, gently pull the fabric away from the lips.  Verify breathing and speaking are comfortable.  You're done!
+
+## Special Notes
+
+If you are not the user of this mask, it's optional to omit Step 4 forming to your face.  Some users may prefer the loop to be roughly formed to a shape, then customizing it to their own face.  Other users may prefer to start with a round loop and do the entire forming process on their own face.
+
+It's also optional to omit Step 5 attaching the hair ties.  If the end user will immediately sterilize the wire loop, the hair ties can be added later by the user, drawing from a sealed package of new hair ties.
+
+Likewise for Step 6 applying the microfiber.  The user may prefer to receive the new microfibers in a factory-sealed package, possibly laundering them before use.
+
+The end user must choose the fabric or filter material to be held against the face.  Inexpensive microfiber squares are sold for cleaning home computer screens and mobile phones, not for medical usage or filtration. 
+
+This guide is not intended to provide medical advice.  Material selection and any usage is the sole responsibility of the end user.
+
+Please send questions or comments to westsiderobotics@verizon.net
 
