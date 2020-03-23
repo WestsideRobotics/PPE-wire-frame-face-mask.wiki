@@ -20,6 +20,7 @@ Wire cutter
 <p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0100-wire-cutter.png" align="center" width="400"><p>
 
 Crimp tool, with groove for 16-14 insulated terminals
+
 <p align="center">[[/Images/0165-wire-crimpers.png|Wire Crimpers]]<p>
 
 Optional: wire stripper
@@ -62,6 +63,8 @@ Allow the wire loop to cool down.  Turn off the heat gun, taking great care to a
 
 Place the butt connector at the bottom, between the lower lip and the chin.  Place the upper part of the loop on the bridge of the nose.  Pinch the wire to shape it around your nose first.  Work downwards from the top, on both sides, pressing and forming the wire against the sides of the nose.  Form a sharper corner downward at the upper cheekbone; this will be an attach point for the ear loops.  From there the wire runs downward across the cheeks, to a sharp corner forward around the front of the chin (under the lower lip).
 
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0400-formed-frame-1.png" align="center" width="400"><p>
+
 Continue this forming work until the loop sits snugly against the face, all around, when pulled gently backward from the left and right sides at the cheekbone 'corner'.  For smaller faces, any extra wire should be pulled outwards towards the ears, making the frame wider and shorter.
 
 ## Step 5: attach the ear loops
@@ -70,9 +73,15 @@ Two standard hair ties can reach from the edge of the frame to the ear.  The sec
 
 Loop one hair tie as shown, tightly around the wire loop, at the upper cheekbone corner.
 
+<p align="center">[[/Images/0410-first-tie-sequence.png|First Hair Tie]]<p>
+
 Then link the other hair tie to the first one, with a tight connection.
 
+<p align="center">[[/Images/0420-second-tie-sequence.png|Second Hair Tie]]<p>
+
 Repeat on the other side.
+
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0530-both-ties-attached.png" align="center" width="400"><p>
 
 It's optional to add another hair tie at the lower cheek corner.  This gives a high pull around the nose, and a low pull against the chin.
 
@@ -80,9 +89,13 @@ It's optional to add another hair tie at the lower cheek corner.  This gives a h
 
 Place the microfiber (fabric) square against the wire frame, with one corner at the high point.  Make sure all of the frame is covered by the fabric.
 
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0440-cloth-overlay.png" align="center" width="400"><p>
+
 Still holding the frame and fabric horizontally, place your face down into the fabric.  Attach the ear loops around the ears.
 
 Raise your head, look in a mirror and adjust the fabric as needed.  It should drape over the wire frame equally all around, with any excess material hanging down below the chin.  Eyesight must not be obstructed.  Verify that protective eyewear can rest above or on top of the frame and fabric.
+
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0500-complete-mask-1.png" align="center" width="400"><p>
 
 If the fabric is uncomfortably tight against the lips, gently pull the fabric away from the lips.  Verify breathing and speaking are comfortable.  You're done!
 
