@@ -1,5 +1,5 @@
 
-This page describes how to make a simple copper wire frame that may hold microfiber fabric or filter material snugly and comfortably against the face.
+This page describes how to make a simple copper wire frame that may hold microfiber fabric or filter material snugly and comfortably against the face.  Material cost is about $0.45 to $0.60 per unit.  Fabrication time is about 1 to 2 minutes.
 
 Please send questions or comments to westsiderobotics@verizon.net
 
@@ -7,17 +7,26 @@ Please send questions or comments to westsiderobotics@verizon.net
 
 Copper wire, AWG 14, solid (not stranded), insulated, 100 ft.  Example source: [Lowe's for $19.57](https://www.lowes.com/pd/Southwire-100-ft-14-AWG-Solid-White-Copper-THHN-Wire-By-the-Roll/1000777308)
 
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0020-copper-wire.png" align="center" width="300"><p>
+
 Heat Shrink Butt Connectors Blue 16-14 AWG, Qty 100.  Example source: [Amazon for $13.99](https://www.amazon.com/gp/product/B07Q7N955L), or $8 on eBay.
+
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0220-connector-1.png" align="center" width="300"><p>
 
 Microfiber cloth, computer/phone wipes, Qty 100, precut square, 5-1/4 to 7 inches.  Example source: [Amazon for $16.99](https://www.amazon.com/gp/product/B083GSDLHM), or $7 on eBay, 13 cm square. 
 
-Hair ties, ponytail holders, Qty 400.  Example source: 99 Cents Only Store, pack of 50 for $0.99.
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0050-microfiber.png" align="center" width="300"><p>
+
+Hair ties (ponytail holders), Qty 400.  Example source: 99 Cents Only Store, pack of 50 for $0.99.
+
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0200-hair-ties.png" align="center" width="300"><p>
+
 
 ## Tools Needed
 
 Wire cutter
 
-<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0100-wire-cutter.png" align="center" width="400"><p>
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0100-wire-cutter.png" align="center" width="300"><p>
 
 Crimp tool, with groove for 16-14 insulated terminals
 
@@ -32,19 +41,19 @@ Heat gun (strong hair dryer might work)
 
 ## Step 1: cut and strip wire
 
-Measure 12 inches from spool, cut wire with wire cutter.  Use same tool or a wire stripper to remove 1/4-inch of the insulation from each end, to expose the solid copper wire.
+From the spool, measure and cut a 12-inch piece of wire.  Use the same wire cutting tool or a wire stripper to remove 3/16 to 1/4-inch of the insulation from each end, to expose the solid copper wire.
 
 ## Step 2: crimp the loop
 
-If using a full-barrel crimper, insert both the bare wire tips into the two ends of the connector.  Ensure both are fully installed, then use the crimp tool to squeeze the entire barrel with both wire tips.
+If using a full-barrel crimper, insert both bare wire tips into the two ends of the butt connector.  Ensure both are fully installed, then use the crimp tool to squeeze the entire barrel with both wire tips.
 
 <p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0241-connector-crimp.png" align="center" width="400"><p>
 
-If using a narrow/single crimper, insert one end of the bare wire tip fully into the butt connector.  Use the crimp tool to squeeze (hard) at the end of the inner metal sleeve of the butt connector.  Make another crimp next to the first one.  Tug gently on the copper wire, to verify that it's firmly gripped inside the connector.
+If using a narrow/single crimper, insert one end of the bare wire tip fully into the butt connector.  Use the crimp tool to squeeze firmly near the end of the inner metal sleeve of the butt connector.  Make another crimp next to the first one.  Tug gently on the copper wire, to verify that it's firmly gripped inside the connector.
 
 <p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0180-wire-crimper-detail.png" align="center" width="400"><p>
 
-Repeat that step for the other end of the wire.  This will form a loop.
+Repeat the crimping for the loose end of the wire inserted in the other end of the butt connector.  This will form a wire loop.
 
 ## Step 3: shrink the connector tubing
 
@@ -69,9 +78,9 @@ Continue this forming work until the loop sits snugly against the face, all arou
 
 ## Step 5: attach the ear loops
 
-Two standard hair ties can reach from the edge of the frame to the ear.  The second hair tie hooks around the ear.
+Two standard hair ties can reach from the edge of the frame to the ear.  The second hair tie loops around the ear.
 
-Loop one hair tie as shown, tightly around the wire loop, at the upper cheekbone corner.
+Loop one hair tie as shown, tightly around the wire loop, at the upper cheekbone 'corner'.
 
 <p align="center">[[/Images/0410-first-tie-sequence.png|First Hair Tie]]<p>
 
@@ -81,7 +90,7 @@ Then link the other hair tie to the first one, with a tight connection.
 
 Repeat on the other side.
 
-<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0530-both-ties-attached.png" align="center" width="400"><p>
+<p align="center">[[/Images/0530-both-ties-attached.png|Both Ties Attached]]<p>
 
 It's optional to add another hair tie at the lower cheek corner.  This gives a high pull around the nose, and a low pull against the chin.
 
@@ -89,7 +98,7 @@ It's optional to add another hair tie at the lower cheek corner.  This gives a h
 
 Place the microfiber (fabric) square against the wire frame, with one corner at the high point.  Make sure all of the frame is covered by the fabric.
 
-<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0440-cloth-overlay.png" align="center" width="400"><p>
+<p align="center">[[/Images/0440-cloth-overlay.png|Both Ties Attached]]<p>
 
 Still holding the frame and fabric horizontally, place your face down into the fabric.  Attach the ear loops around the ears.
 
@@ -101,15 +110,15 @@ If the fabric is uncomfortably tight against the lips, gently pull the fabric aw
 
 ## Special Notes
 
-If you are not the user of this mask, it's optional to omit Step 4 forming to your face.  Some users may prefer the loop to be roughly formed to a shape, then customizing it to their own face.  Other users may prefer to start with a round loop and do the entire forming process on their own face.
+If you are not the user of this mask, it's optional to omit Step 4 (forming to your face).  Some users may prefer the loop to be roughly formed to a shape, then customizing it to their own face.  Other users may prefer to start with a round loop and do the entire forming process on their own face.
 
-It's also optional to omit Step 5 attaching the hair ties.  If the end user will immediately sterilize the wire loop, the hair ties can be added later by the user, drawing from a sealed package of new hair ties.  The bare loop without hair ties can be placed in boiling water (100 degrees C) without damage.  Alternatively, the loop can be wiped clean with isopropyl alcohol.
+It's also optional to omit Step 5 (attaching the ear loops).  If the end user will immediately sterilize the wire loop, the hair ties can be added later by the user, drawing from a sealed package of new hair ties.  The bare loop without hair ties can be placed in boiling water (100 degrees C) without damage.  Alternatively, the loop can be wiped clean with isopropyl alcohol.
 
 Likewise, it's optional to omit Step 6 applying the microfiber.  The user may prefer to receive the new microfibers in a factory-sealed package, possibly laundering them before use.
 
 The end user must choose the fabric or filter material to be held against the face.  Inexpensive microfiber squares are sold for cleaning home computer screens and mobile phones, not for medical usage or filtration. 
 
-This guide is not intended to provide medical advice.  Material selection and any usage is the sole responsibility of the end user.
+This guide is not intended to provide safety advice or medical information.  Material selection and any usage is the sole responsibility of the end user.
 
 Please send questions or comments to westsiderobotics@verizon.net
 
