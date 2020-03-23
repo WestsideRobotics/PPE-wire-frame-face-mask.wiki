@@ -90,9 +90,9 @@ If the fabric is uncomfortably tight against the lips, gently pull the fabric aw
 
 If you are not the user of this mask, it's optional to omit Step 4 forming to your face.  Some users may prefer the loop to be roughly formed to a shape, then customizing it to their own face.  Other users may prefer to start with a round loop and do the entire forming process on their own face.
 
-It's also optional to omit Step 5 attaching the hair ties.  If the end user will immediately sterilize the wire loop, the hair ties can be added later by the user, drawing from a sealed package of new hair ties.
+It's also optional to omit Step 5 attaching the hair ties.  If the end user will immediately sterilize the wire loop, the hair ties can be added later by the user, drawing from a sealed package of new hair ties.  The bare loop without hair ties can be placed in boiling water (100 degrees C) without damage.  Alternatively, the loop can be wiped clean with isopropyl alcohol.
 
-Likewise for Step 6 applying the microfiber.  The user may prefer to receive the new microfibers in a factory-sealed package, possibly laundering them before use.
+Likewise, it's optional to omit Step 6 applying the microfiber.  The user may prefer to receive the new microfibers in a factory-sealed package, possibly laundering them before use.
 
 The end user must choose the fabric or filter material to be held against the face.  Inexpensive microfiber squares are sold for cleaning home computer screens and mobile phones, not for medical usage or filtration. 
 
