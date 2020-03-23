@@ -28,11 +28,12 @@ Wire cutter
 
 <p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0100-wire-cutter.png" align="center" width="300"><p>
 
-Crimp tool, with groove for 16-14 insulated terminals
+Crimp tool, with jaws for 16-14 insulated terminals
 
 <p align="center">[[/Images/0165-wire-crimpers.png|Wire Crimpers]]<p>
 
 Optional: wire stripper
+
 <p align="center">[[/Images/0160-wire-strippers.png|Wire Strippers]]<p>
 
 Heat gun (strong hair dryer might work)
@@ -66,7 +67,6 @@ Turn on the heat gun (low setting), allow it to reach a steady temperature.  App
 Allow the wire loop to cool down.  Turn off the heat gun, taking great care to avoid touching the hot nozzle to any object or material.
 
 <p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0243-connector-done.png" align="center" width="400"><p>
-
 
 ## Step 4: form the loop to your face
 
