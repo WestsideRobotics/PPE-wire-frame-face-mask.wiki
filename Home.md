@@ -1,7 +1,9 @@
 
+<br>
+
 This page describes how to make a simple copper wire frame that may hold microfiber fabric or filter material snugly and comfortably against the face.  Material cost is about $0.45 to $0.60 per unit.  Fabrication time is about 1 to 2 minutes.
 
-Please send questions or comments to westsiderobotics@verizon.net
+<i>Please send questions or comments to westsiderobotics@verizon.net</i>
 
 ## Materials to make 100 masks
 
@@ -110,15 +112,21 @@ If the fabric is uncomfortably tight against the lips, gently pull the fabric aw
 
 ## Special Notes
 
-If you are not the user of this mask, it's optional to omit Step 4 (forming to your face).  Some users may prefer the loop to be roughly formed to a shape, then customizing it to their own face.  Other users may prefer to start with a round loop and do the entire forming process on their own face.
+If you are not the user of this mask, it's optional to omit Step 4 (forming to your face).  Some users may prefer to receive the loop pre-formed to a generic shape, then customize it to their own face.  Other users may prefer to start with a round loop and do the entire forming process on their own face.
 
 It's also optional to omit Step 5 (attaching the ear loops).  If the end user will immediately sterilize the wire loop, the hair ties can be added later by the user, drawing from a sealed package of new hair ties.  The bare loop without hair ties can be placed in boiling water (100 degrees C) without damage.  Alternatively, the loop can be wiped clean with isopropyl alcohol.
 
-Likewise, it's optional to omit Step 6 applying the microfiber.  The user may prefer to receive the new microfibers in a factory-sealed package, possibly laundering them before use.
+Likewise, it's optional to omit Step 6 applying the microfiber.  The user may prefer to receive the new microfiber cloths in a factory-sealed package, possibly laundering them before use.
 
-The end user must choose the fabric or filter material to be held against the face.  Inexpensive microfiber squares are sold for cleaning home computer screens and mobile phones, not for medical usage or filtration. 
+<br>
 
-This guide is not intended to provide safety advice or medical information.  Material selection and any usage is the sole responsibility of the end user.
+**The end user must choose the fabric or filter material to be held against the face.  Inexpensive microfiber squares are sold for cleaning home computer screens and mobile phones, not for medical usage or filtration.**
 
-Please send questions or comments to westsiderobotics@verizon.net
+**This guide is not intended to provide safety advice or medical information.  Material selection and any usage is the sole responsibility of the end user.**
+
+<br>
+
+<br>
+
+<i>Please send questions or comments to westsiderobotics@verizon.net</i>
 
