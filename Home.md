@@ -28,7 +28,7 @@ Wire cutter
 
 <p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0100-wire-cutter.png" align="center" width="300"><p>
 
-Crimp tool, with jaws for 16-14 insulated terminals
+Crimp tool, with jaws for AWG 16-14 insulated terminals
 
 <p align="center">[[/Images/0165-wire-crimpers.png|Wire Crimpers]]<p>
 
