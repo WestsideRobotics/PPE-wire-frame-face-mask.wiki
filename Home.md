@@ -9,7 +9,7 @@ Copper wire, AWG 14, solid (not stranded), insulated, 100 ft.  Example source: [
 
 <p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0020-copper-wire.png" align="center" width="300"><p>
 
-Heat Shrink Butt Connectors Blue 16-14 AWG, Qty 100.  Example source: [Amazon for $13.99](https://www.amazon.com/gp/product/B07Q7N955L), or $8 on eBay.
+Heat-shrink butt connectors, blue for AWG 16-14, Qty 100.  Example source: [Amazon for $13.99](https://www.amazon.com/gp/product/B07Q7N955L), or $8 on eBay.
 
 <p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0220-connector-1.png" align="center" width="300"><p>
 
