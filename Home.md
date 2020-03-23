@@ -17,11 +17,17 @@ Hair ties, ponytail holders, Qty 400.  Example source: 99 Cents Only Store, pack
 
 Wire cutter
 
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0100-wire-cutter.png" align="center" width="400"><p>
+
 Crimp tool, with groove for 16-14 insulated terminals
+<p align="center">[[/Images/0165-wire-crimpers.png|Wire Crimpers]]<p>
 
 Optional: wire stripper
+<p align="center">[[/Images/0160-wire-strippers.png|Wire Strippers]]<p>
 
 Heat gun (strong hair dryer might work)
+
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0150-heat-gun.png" align="center" width="400"><p>
 
 ## Step 1: cut and strip wire
 
@@ -29,7 +35,13 @@ Measure 12 inches from spool, cut wire with wire cutter.  Use same tool or a wir
 
 ## Step 2: crimp the loop
 
-Insert one end of the bare wire tip fully into the butt connector.  Use the crimp tool to squeeze (hard) at the end of the  inner metal sleeve of the butt connector.  Make another crimp next to the first one.  Tug gently on the copper wire, to verify that it's firmly gripped inside the connector.
+If using a full-barrel crimper, insert both the bare wire tips into the two ends of the connector.  Ensure both are fully installed, then use the crimp tool to squeeze the entire barrel with both wire tips.
+
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0241-connector-crimp.png" align="center" width="400"><p>
+
+If using a narrow/single crimper, insert one end of the bare wire tip fully into the butt connector.  Use the crimp tool to squeeze (hard) at the end of the inner metal sleeve of the butt connector.  Make another crimp next to the first one.  Tug gently on the copper wire, to verify that it's firmly gripped inside the connector.
+
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0180-wire-crimper-detail.png" align="center" width="400"><p>
 
 Repeat that step for the other end of the wire.  This will form a loop.
 
@@ -39,7 +51,12 @@ Secure the wire loop to allow safe application of heat.
 
 Turn on the heat gun (low setting), allow it to reach a steady temperature.  Apply hot air to the connector ends, evenly all around.  Avoid aiming at hands, clothing, furniture, etc.  Stop as soon as the connector shrink-tubing has sealed around the wire insulation, evenly all around.
 
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0242-connector-heat.png" align="center" width="400"><p>
+
 Allow the wire loop to cool down.  Turn off the heat gun, taking great care to avoid touching the hot nozzle to any object or material.
+
+<p align="center"><img src="https://github.com/WestsideRobotics/PPE-wire-frame-face-mask/wiki/Images/0243-connector-done.png" align="center" width="400"><p>
+
 
 ## Step 4: form the loop to your face
 
