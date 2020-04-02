@@ -2,11 +2,13 @@
 <br>
 The "Westside" mask was developed for consideration during the COVID-19 crisis.
 
-<br>This page describes how to make a simple copper wire frame that may hold microfiber fabric or filter material snugly and comfortably against the face.  For the basic version shown here, material cost is about $0.45 to $0.60 per unit.  Fabrication time is about 1 to 2 minutes.  Other versions with more elastic loops or cords can increase the material cost to about $0.90 per unit.
+<br>This page describes how to make a simple copper wire frame that may hold microfiber fabric or filter material snugly and comfortably against the face.  Fabrication time is less than 2 minutes.
+
+For the basic version shown here, material cost is about $0.45 to $0.60 per unit.  Other versions with more elastic loops or cords can increase the material cost to about $0.90 per unit.
 
 The wire frame is easily customized to a user's face, and should handle multiple rounds of sterilization and re-use.  It can also be re-shaped to fit another user.
 
-The fabric can be laundered.  The elastics may be considered disposable if sterilization causes them to degrade.
+The microfiber cloth can be laundered.  The elastics may be considered disposable if sterilization causes them to degrade.
 
 <i>Please send questions or comments to westsiderobotics@verizon.net</i>
 
